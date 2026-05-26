@@ -1,0 +1,30 @@
+# FastAPI & Server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database & ORM
+sqlmodel
+geoalchemy2
+psycopg2-binary
+
+# Authentication
+PyJWT
+bcrypt
+
+# Validation & Config
+pydantic
+pydantic-settings
+python-dotenv
+
+# Asynchronous Worker
+celery
+redis
+
+# Data Engine & Machine Learning
+earthengine-api
+geemap
+scikit-learn
+
+# HTTP
+httpx
